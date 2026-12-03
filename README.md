@@ -4,7 +4,7 @@ This geospatial analysis explores where Illinois public schools could host up to
 
 [Open the notebook with results and maps](Chen-ProjectNotebook.ipynb)
 
-![Reported IEP enrollment coverage at 10, 20, and 30 miles for existing sites and with three additional hubs](assets/coverage-by-radius.png)
+![Notebook output showing Illinois school coverage maps at 10-, 20-, and 30-mile radii with up to three new hubs](assets/coverage-maps.png)
 
 | Service radius | Existing coverage | Coverage with three new hubs | Additional students within range |
 | --- | ---: | ---: | ---: |
